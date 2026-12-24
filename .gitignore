@@ -1,0 +1,15 @@
+# .NET
+bin/
+obj/
+*.user
+*.db
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
