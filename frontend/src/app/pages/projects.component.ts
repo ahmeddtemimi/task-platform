@@ -13,7 +13,7 @@ import { ApiService } from '../services/api.service';
     <section class="layout">
       <div class="header">
         <h1>Your projects</h1>
-        <button class="primary" type="button" (click)="showForm.update(v => !v)">
+        <button class="primary" type="button" (click)="showForm.set(!showForm())">
           {{ showForm() ? 'Cancel' : 'New project' }}
         </button>
       </div>

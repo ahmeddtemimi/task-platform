@@ -33,9 +33,9 @@ import { ApiService } from '../services/api.service';
 
       @if (loading()) {
         <p class="muted">Loading board…</p>
-      } @else if (board(); as b) {
+      } @else if (board()) {
         <div class="header">
-          <h1>{{ b.name }}</h1>
+          <h1>{{ board()!.name }}</h1>
           <span class="muted">
             Members:
             @for (member of members(); track member.userId) {
@@ -51,7 +51,7 @@ import { ApiService } from '../services/api.service';
         </form>
 
         <div class="board">
-          @for (column of b.columns; track column.id) {
+          @for (column of board()!.columns; track column.id) {
             <div class="column"
                  (dragover)="onDragOver($event)"
                  (drop)="onDrop($event, column)">
